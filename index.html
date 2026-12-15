@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patrício Ferreira Carvalho | P&amp;F Carvalho Representações</title>
+  <meta
+    name="description"
+    content="P&F Carvalho Representações — Patrício Ferreira Carvalho (CORE-BA 0016684/2000). Representação comercial desde 1997 atendendo mais de 40 cidades na Bahia."
+  />
+
+  <!-- Fonte moderna do Google Fonts (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Arquivo principal de estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       CABEÇALHO / MENU DE NAVEGAÇÃO
+       Dica: altere o nome em ".brand-name" e os links no <nav>.
+  ========================================================== -->
+  <header class="header" id="topo">
+    <div class="container header-content">
+      <a href="#topo" class="brand" aria-label="Voltar ao início">
+        <span class="brand-mark brand-mark-logo">
+          <img src="assets/logo-pf.jpg" alt="Logo P&amp;F Carvalho Representações" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">P&amp;F Carvalho</span>
+          <span class="brand-role">Representações Comerciais</span>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#sobre">Sobre</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#conquistas">Conquistas</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="btn btn-primary btn-sm">Entrar em Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO (PRIMEIRA DOBRA / APRESENTAÇÃO PRINCIPAL)
+    ========================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">P&amp;F Carvalho Representações • Bahia</span>
+          <h1>
+            Conectando <span class="text-blue">grandes marcas</span> aos
+            melhores negócios da região.
+          </h1>
+          <p class="hero-subtitle">
+            Atuando desde <strong>1997</strong> construindo parcerias sólidas
+            entre indústrias de referência e clientes de varejo, atacado e
+            distribuidores, com atendimento próximo e ágil.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary btn-lg">
+              Solicitar Atendimento
+            </a>
+            <a href="#empresas" class="btn btn-outline-light btn-lg">
+              Ver Empresas Representadas
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong data-target="29" data-suffix="+">29+</strong>
+              <span>Anos de experiência</span>
+            </div>
+            <div class="metric">
+              <strong data-target="170" data-suffix="+">170+</strong>
+              <span>Clientes ativos</span>
+            </div>
+            <div class="metric">
+              <strong data-target="4" data-suffix="">4</strong>
+              <span>Marcas representadas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão de destaque visual com foto real -->
+        <div class="hero-card-wrapper">
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <img src="assets/foto-patricio.jpg" alt="Patrício Ferreira Carvalho" />
+            </div>
+            <h2>Patrício Ferreira Carvalho</h2>
+            <p class="profile-title">P&amp;F Carvalho • CORE-BA 0016684/2000</p>
+
+            <ul class="profile-highlights">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Atendimento consultivo e presencial
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Mix selecionado de produtos líderes
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Acompanhamento completo pós-venda
+              </li>
+            </ul>
+
+            <a href="https://wa.me/557192533803" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.6 14.1c-.2.7-1.4 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.8-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4-.1.7.5.2.6.8 2 .9 2.2.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.3.4-.1.7.2.4.9 1.5 1.9 2.4 1.3 1.2 2.4 1.5 2.7 1.7.3.1.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.4.5-.3.8-.2.3.1 2 .9 2.3 1.1.3.2.6.2.6.4.1.2.1 1-.1 1.7z"/></svg>
+              Conversar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO SOBRE
+    ========================================================== -->
+    <section class="section section-white" id="sobre">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="experience-box">
+            <span class="exp-number">1997</span>
+            <span class="exp-label">atuando no mercado<br />com seriedade e resultado</span>
+          </div>
+          <div class="about-panel">
+            <h3>Área de Atuação</h3>
+            <p>
+              Cobertura estratégica em mais de <strong>40 cidades</strong>,
+              atendendo varejo, atacado e distribuidores com visitas periódicas
+              e retorno médio em apenas <strong>30 minutos</strong>.
+            </p>
+            <div class="tags">
+              <span>Varejo</span>
+              <span>Atacado</span>
+              <span>Distribuidores</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="section-tag">Sobre mim</span>
+          <h2>Mais do que vender produtos, construo relações duradouras.</h2>
+          <p>
+            Sou <strong>Patrício Ferreira Carvalho</strong>, à frente da
+            <strong>P&amp;F Carvalho Representações</strong>
+            (Registro CORE-BA 0016684/2000). Atuo como representante comercial
+            desde <strong>1997</strong>, construindo pontes sólidas entre
+            indústrias reconhecidas e mais de <strong>170 clientes</strong> em
+            toda a região.
+          </p>
+          <p>
+            Acredito que uma boa representação vai muito além de tirar pedidos:
+            significa entender o perfil de cada negócio, indicar o mix certo
+            para aumentar o giro e acompanhar cada entrega do início ao fim.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-icon">01</div>
+              <div>
+                <h4>Compromisso</h4>
+                <p>Prazos claros, retornos rápidos e palavra cumprida.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">02</div>
+              <div>
+                <h4>Estratégia</h4>
+                <p>Análise de mix e oportunidades reais para cada cliente.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">03</div>
+              <div>
+                <h4>Proximidade</h4>
+                <p>Presença constante em campo e suporte no pós-venda.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">04</div>
+              <div>
+                <h4>Resultado</h4>
+                <p>Foco no crescimento sustentável da indústria e do lojista.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EMPRESAS REPRESENTADAS
+    ========================================================== -->
+    <section class="section section-light" id="empresas">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Portfólio</span>
+          <h2>Empresas que represento</h2>
+          <p>
+            Trabalho apenas com marcas consolidadas, reconhecidas pela qualidade
+            dos produtos e pela seriedade no atendimento ao mercado.
+          </p>
+        </div>
+
+        <div class="brands-grid">
+          <article class="brand-card">
+            <div class="brand-logo-box logo-bg-green">
+              <img src="assets/logo-kelldrin.png" alt="Logo Kelldrin" />
+            </div>
+            <span class="brand-category">Controle de Pragas &amp; Casa</span>
+            <h3>Kelldrin</h3>
+            <p>
+              Linha reconhecida no mercado de inseticidas, raticidas e soluções
+              domissanitárias de alta eficácia e excelente giro no varejo e
+              atacado.
+            </p>
+            <span class="brand-since">Marca representada</span>
+          </article>
+
+          <article class="brand-card">
+            <div class="brand-logo-box logo-bg-blue">
+              <img src="assets/logo-qodor.png" alt="Logo Q-Odor" />
+            </div>
+            <span class="brand-category">Aromatizantes &amp; Higienização</span>
+            <h3>Q-Odor</h3>
+            <p>
+              Produtos práticos e bem aceitos para aromatização e cuidado de
+              ambientes, levando valor agregado e ótima margem aos lojistas.
+            </p>
+            <span class="brand-since">Marca representada</span>
+          </article>
+
+          <article class="brand-card">
+            <div class="brand-logo-box logo-bg-black">
+              <img src="assets/logo-gran-romano.jpg" alt="Logo Gran Romano" />
+            </div>
+            <span class="brand-category">Alimentos &amp; Gastronomia</span>
+            <h3>Gran Romano</h3>
+            <p>
+              Portfólio diferenciado para varejo, atacado e distribuidores,
+              com padrão de qualidade consistente e forte presença comercial.
+            </p>
+            <span class="brand-since">Marca representada</span>
+          </article>
+
+          <article class="brand-card">
+            <div class="brand-logo-box logo-bg-white">
+              <img src="assets/logo-vanisul.png" alt="Logo Vinícola Vanisul" />
+            </div>
+            <span class="brand-category">Vinhos &amp; Bebidas</span>
+            <h3>Vinícola Vanisul</h3>
+            <p>
+              Tradição desde 1964 com linha completa de vinhos e bebidas para
+              diversificar a gôndola e ampliar as vendas dos parceiros.
+            </p>
+            <span class="brand-since">Marca representada</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONQUISTAS & TRAJETÓRIA
+    ========================================================== -->
+    <section class="section section-dark" id="conquistas">
+      <div class="container">
+        <div class="section-header center light">
+          <span class="section-tag">Resultados</span>
+          <h2>Conquistas ao longo da jornada</h2>
+          <p>
+            Reconhecimentos construídos com consistência, metas batidas e
+            respeito por cada parceiro comercial.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card">
+            <span class="achievement-year">Desde 1997</span>
+            <h3>Quase 3 Décadas de Mercado</h3>
+            <p>
+              Trajetória sólida construída com ética, presença constante em
+              campo e confiança conquistada em cada negociação.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-year">2000</span>
+            <h3>Registro CORE-BA 0016684/2000</h3>
+            <p>
+              Atuação formalizada e regulamentada junto ao Conselho Regional
+              dos Representantes Comerciais da Bahia.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-year">Carteira</span>
+            <h3>+ de 170 Clientes Ativos</h3>
+            <p>
+              Relacionamento próximo com empresas de varejo, atacado e
+              distribuidores em mais de 40 cidades da região.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-year">Agilidade</span>
+            <h3>Retorno Médio em 30 Minutos</h3>
+            <p>
+              Compromisso real com atendimento rápido, suporte em pedidos e
+              acompanhamento pós-venda sem burocracia.
+            </p>
+          </article>
+        </div>
+
+        <div class="stats-banner">
+          <div>
+            <strong>1997</strong>
+            <span>Ano de início no mercado</span>
+          </div>
+          <div>
+            <strong>40+</strong>
+            <span>Cidades atendidas</span>
+          </div>
+          <div>
+            <strong>30 min</strong>
+            <span>Retorno médio ao cliente</span>
+          </div>
+          <div>
+            <strong>170+</strong>
+            <span>Clientes ativos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DEPOIMENTOS
+    ========================================================== -->
+    <section class="section section-white" id="depoimentos">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Confiança</span>
+          <h2>O que dizem clientes e parceiros</h2>
+          <p>
+            A credibilidade de um representante é medida pelo que quem compra e
+            quem fabrica fala sobre o trabalho dele.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p>
+              “Trabalhar com o Patrício faz toda a diferença. Ele entende o que
+              gira na nossa operação e sempre resolve qualquer dúvida com muita
+              agilidade.”
+            </p>
+            <footer>
+              <strong>Nery</strong>
+              <span>Comprador • Macro Real</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>
+              “Um profissional sério e muito comprometido. O retorno rápido e o
+              acompanhamento próximo facilitam muito o nosso dia a dia de
+              compras.”
+            </p>
+            <footer>
+              <strong>Ailton</strong>
+              <span>Comprador • Total Atacado</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p>
+              “Atendimento direto, transparente e de confiança. Sempre nos
+              mantém bem abastecidos com marcas de ótima saída.”
+            </p>
+            <footer>
+              <strong>Ronaldo</strong>
+              <span>Proprietário • Bom Gosto</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTATO
+    ========================================================== -->
+    <section class="section section-light" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Contato</span>
+          <h2>Vamos fazer bons negócios juntos?</h2>
+          <p>
+            Seja para solicitar um catálogo, agendar uma visita na sua loja ou
+            apresentar sua indústria para representação, envie uma mensagem.
+          </p>
+
+          <div class="contact-list">
+            <a href="https://wa.me/557192533803" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.33 1.78.63 2.62a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.46-1.2a2 2 0 012.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Telefone / WhatsApp</strong>
+                <span>(71) 9253-3803</span>
+              </div>
+            </a>
+
+            <a href="mailto:patricio.fcarvalho@gmail.com" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2zm16 2l-8 5-8-5"/></svg>
+              </div>
+              <div>
+                <strong>E-mail</strong>
+                <span>patricio.fcarvalho@gmail.com</span>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Região Atendida</strong>
+                <span>Bahia (+ de 40 cidades)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Envie uma mensagem</h3>
+
+          <div class="form-group">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: João Silva" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="empresa">Empresa / Loja</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Ex.: Comercial Silva" />
+            </div>
+            <div class="form-group">
+              <label for="telefone">WhatsApp / Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(71) 99999-9999" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option value="Quero solicitar um catálogo">Quero solicitar um catálogo</option>
+              <option value="Quero agendar uma visita">Quero agendar uma visita</option>
+              <option value="Quero representar minha marca">Sou indústria e quero conversar</option>
+              <option value="Outro assunto">Outro assunto</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="4"
+              placeholder="Conte brevemente como posso ajudar..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            Enviar Mensagem
+          </button>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       RODAPÉ
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/logo-pf.jpg" alt="Logo P&amp;F Carvalho Representações" class="footer-logo" />
+        <div>
+          <strong>P&amp;F Carvalho Representações</strong>
+          <p>Patrício Ferreira Carvalho • CORE-BA 0016684/2000</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#topo">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#conquistas">Conquistas</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="anoAtual">2026</span> P&amp;F Carvalho Representações. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- Arquivo de interatividade -->
+  <script src="script.js"></script>
+</body>
+</html>
